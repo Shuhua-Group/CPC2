@@ -1,9 +1,7 @@
-# Introduction
-Despite over the last two decades the reference human genome sequence has served as the foundation for genetic and biomedical research and applications, there is a broad consensus that no single reference sequence can represent the genomic diversity of global populations.
+# Chinese Pangenome Consortium Phase.II
+#Introduction
+Here, we present the Chinese Pangenome Reference 2.0 (CPC.Ref2), a major expansion in scale, resolution, and functional depth. CPC.Ref2 comprises 948 haplotype-resolved, near-T2T genome assemblies generated from 474 individuals representing 60 ethnic groups across China. In addition to achieving unprecedented assembly continuity and accuracy at population scale, CPC.Ref2 integrates multiple layers of functional genomics data, including full-length transcriptomes, chromatin accessibility profiles, and DNA methylation maps, enabling systematic annotation of coding and non-coding elements. This framework allows us to characterize population-specific structural variation, dynamic gene copy events, regulatory diversity, archaic introgression, and signatures of natural selection with high precision.
 
-On one hand, high-quality population-specific and haplotype-resolved genome references are necessary for genetic and medical analysis. On the other hand, there is a clear need to shift from a single reference to a pangenome form that better represents genomic diversity, or allelic variation within and across human populations.
-
-Here, we present the first effort (Phase I) of the Chinese Pangenome Consortium (CPC) with the draft CPC pangenome reference based on 116 high-quality haplotype-resolved assemblies from 58 core samples representing 36 minority Chinese ethnic groups and 6 assemblies of the Han Chinese.
 
 ## Files
 CPC pangenome reference
@@ -17,6 +15,8 @@ The above files are available as described in the "Data availability" section of
 
 ## Pipeline
 The processing flow and details can be obtained from the protocol.
+
+
 
 Contact
 Correspondence and requests for materials should be addressed to S.X. (Email: xushua@fudan.edu.cn).
