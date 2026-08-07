@@ -17,7 +17,6 @@ The above files are available as described in the "Data availability" section of
 The processing flow and details can be obtained from the protocol.
 
 
-
-Contact
+# Contact
 Correspondence and requests for materials should be addressed to S.X. (Email: xushua@fudan.edu.cn).
-For technical questions and bug reports, please contact Y.G. (Email: gaoyang@fudan.edu.cn).
+For technical questions and bug reports, please contact S.L. (Email: songyangli22@m.fudan.edu.cn).
