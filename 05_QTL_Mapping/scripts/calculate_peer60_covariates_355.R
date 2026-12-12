@@ -1,6 +1,6 @@
 #!/usr/bin/env Rscript
 
-default_expr <- "QTL/cpc2.356.expression.for_qtl_sorted_normalized.bed"
+default_expr <- "QTL/cpc2.355.expression.for_qtl_sorted_normalized.bed"
 default_cov <- "QTL/QTL_cov_355_PC5.txt"
 default_peer_only <- "QTL/QTL_cov_355_PC5.peer60_only.txt"
 default_alpha <- "QTL/QTL_cov_355_PC5.peer60_alpha.txt"
