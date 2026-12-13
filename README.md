@@ -5,21 +5,25 @@ Here, we present the Chinese Pangenome Reference 2.0 (CPC.Ref2), a major expansi
 
 ## Repository Structure
 
-1. [Genome Assembly](01_Genome_Assembly/) -
+1. [Genome Assembly](01_Genome_Assembly/)
 
     Genome assembly (hifiasm), QC, and contig-to-chromosome anchoring with near-complete assessment against CHM13.
-    
-2.[Variant Calling](02_Variant_Calling/) - 
-    Multi-caller SNV & SV detection from haplotype assemblies and long read data.
 
-3.[Pangenome Construction & Application](03_Pangenome_Construction/) - 
-    Minigraph-Cactus pangenome graphs for CPC2 samples (234 and 477 sample panels) and CPC2-HPRC2 samples (467 sample panels) on CHM13 and GRCh38.
- 
-4.[Gene Copy Event](04_Gene_Copy_Event/) - 
-    Gene copy-number variation analysis (presence / absence detection) across the population.
- 
-5.[Multi-omics Data Mapping](05_QTL_Mapping/) - 
-    Expression (eQTL) and chromatin accessibility (caQTL) mapping by TensorQTL.
+   2.[Variant Calling](02_Variant_Calling/)
+
+   Multi-caller SNV & SV detection from haplotype assemblies and long read data.
+
+   3.[Pangenome Construction & Application](03_Pangenome_Construction/)
+
+   Minigraph-Cactus pangenome graphs for CPC2 samples (234 and 477 sample panels) and CPC2-HPRC2 samples (467 sample panels) on CHM13 and GRCh38.
+
+   4.[Gene Copy Event](04_Gene_Copy_Event/)
+
+   Gene copy-number variation analysis (presence / absence detection) across the population.
+
+   5.[Multi-omics Data Mapping](05_QTL_Mapping/)
+
+   Expression (eQTL) and chromatin accessibility (caQTL) mapping by TensorQTL.
 
 ## Resource & Data Availbility
 
