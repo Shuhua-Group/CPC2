@@ -4,7 +4,7 @@ Here, we present the Chinese Pangenome Reference 2.0 (CPC.Ref2), a major expansi
 
 
 ## Repository Structure
-1. [Genome Assembly](01_Genome_Assembly/) - 
+    1. [Genome Assembly](01_Genome_Assembly/) - 
     Genome assembly (hifiasm), QC, and contig-to-chromosome anchoring with near-complete assessment against CHM13.
     
     2.[Variant Calling](02_Variant_Calling/) - 
