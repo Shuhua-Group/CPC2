@@ -7,7 +7,7 @@ Here, we present the Chinese Pangenome Reference 2.0 (CPC.Ref2), a major expansi
 
 1. [Genome Assembly](01_Genome_Assembly/)
 
-    Genome assembly (hifiasm), QC, and contig-to-chromosome anchoring with near-complete assessment against CHM13.
+    Genome assembly (hifiasm), QC, and contig-to-chromosome anchoring with near-complete assessment against CHM13. Information including quality assessment and assembly strategy of each sample can be found in [Assembly_meta_data.tsv](01_Genome_Assembly/data/Assembly_meta_data.tsv)
 
 2. [Variant Calling](02_Variant_Calling/)
  
